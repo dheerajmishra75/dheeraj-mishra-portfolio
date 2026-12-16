@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio content (text, links, image paths) lives in `src/data/portfolio.ts`; section components in `src/components/portfolio/` only lay it out. Why: content can change without touching layout.
+- The page is a single route (`src/routes/index.tsx`) with hash-anchored sections. Why: the brief asks for a one-page portfolio with smooth scrolling.
+- Colors come from tokens in `src/styles.css`; the Joker Esports section uses its own `joker-*` tokens. Why: keeps that section visually distinct without hard-coded colors.
