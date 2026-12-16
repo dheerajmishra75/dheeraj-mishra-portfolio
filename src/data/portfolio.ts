@@ -9,11 +9,11 @@ export const profile = {
   photo: "/images/profile/dheeraj-profile.jpg",
 };
 
-// The PDF lives at public/resume/Dheeraj-Mishra-Resume.pdf. Set `available` to false to switch the download buttons off.
+// Set `available` to false to switch the download buttons off.
 export const resume = {
   available: true,
-  href: "/resume/Dheeraj-Mishra-Resume.pdf",
-  filename: "Dheeraj-Mishra-Resume.pdf",
+  href: "/resume/my_resume.pdf",
+  filename: "my_resume.pdf",
 };
 
 export const links = {
