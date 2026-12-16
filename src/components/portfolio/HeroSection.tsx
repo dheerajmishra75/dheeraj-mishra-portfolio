@@ -82,15 +82,16 @@ export function HeroSection() {
 
         <div className="lg:col-span-5">
           <div className="relative mx-auto w-full max-w-xs sm:max-w-sm lg:ml-auto lg:mr-0">
-            <div className="absolute -right-3 -top-3 size-full rounded-full border border-primary/30" aria-hidden="true" />
-            <img
-              src={profile.photo}
-              alt="Portrait of Dheeraj Mishra"
-              width={858}
-              height={858}
-              fetchPriority="high"
-              className="relative aspect-square w-full rounded-full object-cover"
-            />
+            <div className="aspect-square w-full overflow-hidden rounded-full ring-1 ring-border/50">
+              <img
+                src={profile.photo}
+                alt="Portrait of Dheeraj Mishra"
+                width={858}
+                height={858}
+                fetchPriority="high"
+                className="h-full w-full object-cover"
+              />
+            </div>
             <ChartDetail />
           </div>
         </div>

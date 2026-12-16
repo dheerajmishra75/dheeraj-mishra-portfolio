@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin, MessageCircle } from "lucide-react";
 import { links, profile } from "@/data/portfolio";
 import { cn } from "@/lib/utils";
 import { buttonBase, buttonVariants, ExternalLink } from "./primitives";
@@ -29,9 +29,15 @@ export function ContactSection() {
         </p>
 
         <div className="mt-10 flex flex-wrap gap-3">
-          <a href={links.email} className={cn(buttonBase, buttonVariants.solid)}>
-            <Mail className="size-4" aria-hidden="true" />
-            Email Me
+          <a
+            href="https://wa.me/918958974819"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp (+91 8958974819, opens in a new tab)"
+            className={cn(buttonBase, buttonVariants.solid)}
+          >
+            <MessageCircle className="size-4" aria-hidden="true" />
+            +91 8958974819
           </a>
           <ExternalLink
             href={links.linkedin}

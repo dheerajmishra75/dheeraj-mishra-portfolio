@@ -304,6 +304,12 @@ export const projects: Project[] = [
     number: "06",
     name: "ThinkFlow AI",
     category: "AI Product",
+    image: {
+      src: "/images/projects/ThinkFlow AI Study Planner Dashboard.png",
+      alt: "ThinkFlow AI study planner dashboard",
+      width: 1672,
+      height: 941,
+    },
     summary:
       "An AI-powered student productivity and study-planning workspace built around a simple philosophy: Plan → Focus → Improve.",
     problem:
